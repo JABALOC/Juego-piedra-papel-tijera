@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>piedraPapelTijera</title>
+    <link rel="stylesheet" href="piedraPapelTijera3.0.css">
+    <script src="piedraPapelTijera3.0.js" defer></script>
+</head>
+<body>
+    <h1>Juego de piedra papel tijera</h1>
+
+    <form class="entrada">
+        <label for="nombre">Introduce tu nombre: </label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+        <span id="error_nombre" style="color: red; display: none;">Nombre_incorrecto</span><br><br>
+        <label for="numero" id="label_numero">¿Cuántas partidas quieres jugar?</label>
+        <input type="number" id="numero" name="numero" value="1">
+        <span id="error_numero" style="color: red; display: none;"></span><br><br>
+        <button id="jugar" type="button">¡JUGAR!</button>
+
+    </form>
+    <div class="elegir_opciones">
+        <h3 id="opciones">Jugando la partida <span id="partida_actual">0</span> de <span id="total_partidas">0.</span></h3>
+        <img id="opcion_piedra" src="img/piedraJugador.png" class="opcion_habilitada" alt="piedra">
+        <img id="opcion_papel" src="img/papelJugador.png" class="opcion_deshabilitada" alt="papel">
+        <img id="opcion_tijera" src="img/tijeraJugador.png" class="opcion_deshabilitada" alt="tijera">
+
+    </div>
+    <div class="ya">
+        <h2>Piedra, papel, tijera... <button id="boton_ya" type="button">¡YA!</button></h2>
+        <img id="opcion_maquina" src="img/defecto.png" alt="opcion_maquina">
+    </div>
+    <div class="historial">
+        <h3>Historial de partidas</h3>
+        <ul id="historial"></ul>
+        <p id="mensaje_final" style="display: none"></p>
+        <button id="boton_reset" type="button">RESET</button>
+    </div>
+    
+</body>
+</html>

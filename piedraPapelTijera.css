@@ -1,0 +1,51 @@
+img{
+    width: 100px;
+    height: 100px;
+}
+
+/* Opciones dehabilitadas (gris) */
+.opcion_deshabilitada{
+    filter: grayscale(100%);
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+/* Opciones habilitadas (seleccionadas) */
+.opcion_seleccionada{
+    border: 5px solid red;
+    cursor: pointer;
+}
+
+.historial li {
+    display: block; /* Aseguramos que cada li esté en una línea separada */
+    margin-bottom: 5px;
+}
+
+.resultado_ganado, .resultado_perdido, .resultado_empate {
+    display: inline-block; /* Mantener esto para que el color de fondo no ocupe toda la línea */
+    background-color: #d4edda; /* Verde */
+    color: #155724; /* Texto verde */
+    border: 2px solid #0af040;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 5px 0;
+    width: fit-content; /* Ajuste para que el texto no ocupe toda la línea */
+}
+
+/* Asegúrate de cambiar los colores según el tipo de resultado */
+.resultado_perdido {
+    background-color: #f8d7da; /* Rojo */
+    color: #721c24; /* Texto rojo */
+    border: 2px solid #f60808;
+}
+
+.resultado_empate {
+    background-color: #e2e3e5; /* Gris */
+    color: #383d41; /* Texto gris */
+    border: 2px solid #5a5a5a;
+}
+#mensaje_final{
+    font-size: 20px;
+    margin-left: 60px;
+    font-weight: bold;
+}
